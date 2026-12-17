@@ -12,7 +12,7 @@ public class XXXCompetitor {
 	protected double score3;
 	
 	
-	public XXXCompetitor(String firstName, String lastName, double score1, double score2, double score3,  		String level, String country) {
+	public XXXCompetitor(String firstName, String lastName, double score1, double score2, double score3, String level, String country) {
 		
 		name = new Name(firstName, lastName);
 		
