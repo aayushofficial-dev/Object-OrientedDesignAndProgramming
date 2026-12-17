@@ -65,7 +65,7 @@ public class XXXCompetitor {
 	}
 	
 	// method 2: weighted average
-	public double getOverallScore(double s1, double s2, double s3) {
+	public double getOverallScore(double score1, double score2, double score3) {
 		double w1 = 1;
 		double w2 = 2;
 		double w3 = 3;
@@ -84,7 +84,7 @@ public class XXXCompetitor {
 			w3 = 5;
 		}
 		
-		return (s1 * w1 + s2 * w2 + s3 * w3) / (w1 + w2 + w3);
+		return (score1 * w1 + score2 * w2 + score3 * w3) / (w1 + w2 + w3);
 	}
 	
 }

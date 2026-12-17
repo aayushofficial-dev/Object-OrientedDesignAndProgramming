@@ -29,13 +29,25 @@ public class Main {
 		System.out.println(a1.getCountry());
 		
 		// 4. Runtime polymorphism
-		XXXCompetitor c = new AdvancedCompetitor("Aayush", "Shah", 90, 85, 65, "Beginner", "Nepal");
+		XXXCompetitor competitor = new AdvancedCompetitor("Aayush", "Shah", 90, 85, 65, "Beginner", "Nepal");
 		
-		System.out.println("OverallScore: " + c.getOverallScore());
+		System.out.println("OverallScore: " + competitor.getOverallScore());
 		
 		// 5. Method Overloading
-		System.out.println("Simple Average: " + c.getOverallScore());
-		System.out.println("Weighted Average: " + c.getOverallScore(80, 90, 85));
+		System.out.println("Simple Average: " + competitor.getOverallScore());
+		System.out.println("Weighted Average: " + competitor.getOverallScore(80, 90, 85));
+		
+		// 8. Upcasting:
+		XXXCompetitor c = new AdvancedCompetitor("Aayush", "Shah", 20, 30, 40, "Intermediate", "UK"); 
+		
+		System.out.println(c.getOverallScore());
+		
+		// Explain why c can only access methods in XXXCompetitor (parent class).
+		// ==> because c belongs to the parent reference. 
+		
+		// downcasting
+		((AdvancedCompetitor) c).extraTraining();
+		
 		
 	}
 }
