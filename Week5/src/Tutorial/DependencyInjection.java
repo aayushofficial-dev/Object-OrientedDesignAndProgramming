@@ -24,7 +24,7 @@ class College {
 	}
 	
 	void notifyStudent() {
-		System.out.println("Your class starts at 7 AM.");
+		notification.send("Your class starts at 7 AM.");
 	}
 }
 
